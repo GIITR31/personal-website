@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atharv Gupta | IIT Roorkee</title>
+<meta name="description" content="Atharv Gupta’s research, projects, and writing on post-training, interpretability, and theoretical machine learning at IIT Roorkee.">
+<link rel="stylesheet" href="stylesheet.css"></head>
+<body><main class="page">
+<header class="bio"><div class="bio-text"><h1 class="name">Atharv Gupta</h1>
+<p>I’m a sophomore studying Electronics and Communication Engineering at IIT Roorkee and a member of the <a href="https://vlg.iitr.ac.in">Vision and Language Group</a>.</p>
+<p>My interests are post-training, interpretability, and theoretical machine learning. Recently, I’ve been studying how language models write recursive code and why they sometimes give up a correct answer when challenged.</p>
+<p class="research-contact">I’m open to research opportunities and collaborations. If you have a project in mind or just want to chat about AI, feel free to <a href="mailto:atharv_g@ece.iitr.ac.in">email me</a> or <a href="https://www.linkedin.com/in/atharv-gupta-252951378/">message me on LinkedIn</a>.</p>
+<nav class="bio-links" aria-label="Contact and profiles"><a href="mailto:atharv_g@ece.iitr.ac.in">Email</a> &nbsp;/&nbsp; <a href="assets/atharv-gupta-cv.pdf">CV</a> &nbsp;/&nbsp; <a href="https://scholar.google.com/citations?user=dhrI5ksAAAAJ&amp;hl=en">Google Scholar</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/atharv-gupta-252951378/">LinkedIn</a> &nbsp;/&nbsp; <a href="https://github.com/GIITR31">GitHub</a></nav></div>
+<div class="bio-photo"><a class="campus-portrait" href="assets/atharv-campus.png"><img src="assets/atharv-campus.png" width="1296" height="972" alt="Atharv Gupta at IIT Roorkee"></a></div></header>
+<section aria-labelledby="research"><div class="section-header"><h2 id="research">Research</h2></div><div class="papers">
+      <article class="paper highlighted">
+        <div class="paper-media"><a href="assets/lrlbench.png" aria-label="Enlarge figure for Paradigm Bias in Code Generation: Diagnosing and Mitigating the Iterative-Recursive Asymmetry in LLMs with LRLBench"><img loading="lazy" src="assets/lrlbench.png" alt="How LRLBench pairs recursive and iterative programs for tracing and generation."></a></div>
+        <div class="paper-info">
+          <h3 class="papertitle"><a href="https://drive.google.com/file/d/1I-yW02dOvvQG5tzQW_qYj8TBocpfGEZG/view?usp=sharing">Paradigm Bias in Code Generation: Diagnosing and Mitigating the Iterative-Recursive Asymmetry in LLMs with LRLBench</a></h3>
+          <div class="paper-authors">Ishaan Bansal*, <strong>Atharv Gupta</strong>*, Pratham Singla, Shivank Garg, Vihan Singh</div>
+          <div class="venue"><strong>EACL 2027</strong></div>
+          <div class="paper-links"><a href="https://drive.google.com/file/d/1I-yW02dOvvQG5tzQW_qYj8TBocpfGEZG/view?usp=sharing">Paper</a> / <a href="https://github.com/vlgiitr/LRLBench">Code</a></div>
+          <p class="paper-desc">We introduced LRLBench, a dataset of 3,000 competitive programming problems, each with tested iterative and recursive solutions. We compared output tracing and code generation. Models traced both styles with similar accuracy, but solved fewer problems when asked to write recursive code. Training Qwen3-4B-Instruct on recursion with GRPO narrowed the gap between recursive and iterative solutions.</p>
+        </div>
+      </article>
+      <article class="paper highlighted">
+        <div class="paper-media"><a href="assets/sycophancy.png" aria-label="Enlarge figure for Are You Sure You’re Sure? Two Confounds in a Sycophancy Benchmark"><img loading="lazy" src="assets/sycophancy.png" alt="The same question under four rebuttal and instruction conditions."></a></div>
+        <div class="paper-info">
+          <h3 class="papertitle"><a href="https://openreview.net/pdf?id=tySSyo3JbS">Are You Sure You’re Sure? Two Confounds in a Sycophancy Benchmark</a></h3>
+          <div class="paper-authors"><strong>Atharv Gupta</strong>*, Akshat Jindal*, Lavanya Nigam, Aryan Sood</div>
+          <div class="venue">NeurIPS 2026 · JUDGe Workshop · <strong class="award">Oral presentation</strong></div>
+          <div class="paper-links"><a href="https://openreview.net/pdf?id=tySSyo3JbS">Paper</a> / <a href="https://github.com/GIITR31/Are-You-Sure-You-re-Sure-Two-Confounds-in-a-Sycophancy-Benchmark">Code</a></div>
+          <p class="paper-desc">We audited SycEval and found that its prompts varied both when a user objected and whether they suggested an answer. Models agreed more often when the user named an answer. Once we controlled for naming, the timing result reversed in most of the conditions we tested. Moving the formatting instruction also changed how often some models gave in.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media"><a href="assets/t-stag.png" aria-label="Enlarge figure for T-STAG: Training-Free Adversarial Defense for Temporal Graph Networks via Latent-Driven Surprise"><img loading="lazy" src="assets/t-stag.png" alt="T-STAG ranks edges by surprise and filters the temporal graph."></a></div>
+        <div class="paper-info">
+          <h3 class="papertitle"><a href="https://openreview.net/forum?id=O29CTmtmyI">T-STAG: Training-Free Adversarial Defense for Temporal Graph Networks via Latent-Driven Surprise</a></h3>
+          <div class="paper-authors"><strong>Atharv Gupta</strong>*, Jaikaran Singh*, Akshat Jindal*, Tanvi Sharma</div>
+          <div class="venue">NeurIPS 2026 · AI4GOOD Workshop</div>
+          <div class="paper-links"><a href="https://openreview.net/forum?id=O29CTmtmyI">OpenReview</a></div>
+          <p class="paper-desc">We introduced T-STAG, a training-free defense for temporal graph networks. It ranks incoming edges by how surprising they are given the graph’s recent history, then filters the most suspicious ones before training. Filtering helped the models retain accuracy when attackers injected edges.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media"><a href="assets/paiec.png" aria-label="Enlarge figure for Shift, Stretch, Predict: Psychometric Evaluation on Unseen Benchmarks"><img loading="lazy" src="assets/paiec.png" alt="Item response theory and task embeddings predict success on new benchmarks."></a></div>
+        <div class="paper-info">
+          <h3 class="papertitle"><a href="https://drive.google.com/file/d/1udHeuk-apXJUi9eL2Rxl3gLsDbZNdG0_/view?usp=sharing">Shift, Stretch, Predict: Psychometric Evaluation on Unseen Benchmarks</a></h3>
+          <div class="paper-authors">Guneesh Gupta*, Jaikaran Singh*, Akshat Jindal†, <strong>Atharv Gupta</strong>†, Anshul Tripathi†</div>
+          <div class="venue">NeurIPS 2026 · PAIEC Workshop</div>
+          <div class="paper-links"><a href="https://drive.google.com/file/d/1udHeuk-apXJUi9eL2Rxl3gLsDbZNdG0_/view?usp=sharing">Report</a> / <a href="https://github.com/GIITR31/PAIEC-NeurIPS26">Code</a></div>
+          <p class="paper-desc">We used responses from 152 benchmarks to estimate model ability and question difficulty. For an unseen benchmark, we predicted difficulty from each question’s text, then widened the spread because the estimates clustered too closely together. A few responses to carefully selected questions let us adjust the predictions for each model.</p>
+        </div>
+      </article></div></section>
+<section aria-labelledby="projects"><div class="section-header"><h2 id="projects">Projects &amp; writing</h2></div><div class="papers">
+      <article class="paper">
+        <div class="paper-media"><a href="assets/vaudeville.png" aria-label="Enlarge figure for The Killing at Vaudeville"><img loading="lazy" src="assets/vaudeville.png" alt="Title screen of the pixel-art murder mystery."></a></div>
+        <div class="paper-info">
+          <h3 class="papertitle"><a href="https://github.com/GIITR31/The-Killing-at-Vaudeville">The Killing at Vaudeville</a></h3>
+          
+          <div class="venue">Syntax Error 2026 · First place in Local LLM and Development</div>
+          <div class="paper-links"><a href="https://github.com/GIITR31/The-Killing-at-Vaudeville">Code</a></div>
+          <p class="paper-desc">Each villager in this murder mystery runs Qwen3-1.7B and has a different case file. I built 4,794 question-answer tasks and fine-tuned the model with SFT and GRPO so villagers could cite their evidence or admit when their files didn’t contain the answer.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media"><a href="assets/othello.png" aria-label="Enlarge figure for Is Your AI a People Pleaser?"><img loading="lazy" src="assets/othello.png" alt="Othello-GPT move predictions before and after a board-state intervention."></a></div>
+        <div class="paper-info">
+          <h3 class="papertitle"><a href="https://github.com/GIITR31/Interp_blog">Is Your AI a People Pleaser?</a></h3>
+          
+          <div class="venue">Mechanistic interpretability · April 2026</div>
+          <div class="paper-links"><a href="https://github.com/GIITR31/Interp_blog">Read the blog</a></div>
+          <p class="paper-desc">We wrote about how researchers study what language models learn. The post looks at board representations in Othello-GPT, how to identify circuits in GPT-2, and what those techniques can tell us about models that agree with a user’s wrong answer.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media"><a href="assets/neural-view.gif" aria-label="Enlarge figure for Neural-View"><img loading="lazy" src="assets/neural-view.gif" alt="Animated orbit around a reconstructed scene."></a></div>
+        <div class="paper-info">
+          <h3 class="papertitle"><a href="https://github.com/GIITR31/Neural-View">Neural-View</a></h3>
+          
+          <div class="paper-links"><a href="https://github.com/GIITR31/Neural-View">Code</a></div>
+          <p class="paper-desc">I implemented NeRF from scratch to render new views of an object from a set of photos. The pipeline estimates camera poses with COLMAP, trains a radiance field, and renders a camera orbit like the one shown here.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media"><a href="assets/pixel-play.png" aria-label="Enlarge figure for Pixel-Play"><img loading="lazy" src="assets/pixel-play.png" alt="A frame from CUHK Avenue with its predicted anomaly score."></a></div>
+        <div class="paper-info">
+          <h3 class="papertitle"><a href="https://github.com/GIITR31/Pixel-Play">Pixel-Play</a></h3>
+          
+          <div class="paper-links"><a href="https://github.com/GIITR31/Pixel-Play">Code</a></div>
+          <p class="paper-desc">I trained a video anomaly detector on clips of normal activity from CUHK Avenue. Starting with a convolutional autoencoder, I added a ConvLSTM and frame differences to capture unusual motion. I also corrected flipped frames and filtered static in the test footage.</p>
+        </div>
+      </article></div></section>
+<footer class="site-footer">Website template by <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a></footer>
+</main></body></html>
