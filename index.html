@@ -59,7 +59,7 @@
           
           <div class="venue">LessWrong · December 2026</div>
           <div class="paper-links"><a href="https://www.lesswrong.com/posts/xvHHwMxDmXDFxFQab/can-one-hidden-state-make-a-reasoning-model-safer-putting-1">Read the blog</a></div>
-          <p class="paper-desc">We tested whether transferring a single mapped hidden state from Qwen2.5-7B-Instruct could restore safer behavior in its reasoning-tuned descendant, OpenThinker3-7B. Neither hidden-state transfer nor activation steering reliably reduced harmful replies on AILuminate, even though the same transfer changed OpenThinker3’s factual answers as a positive control. By contrast, adapting a training-based SafeReAct LoRA adapter reduced harmful replies while preserving GSM8K math accuracy.</p>
+          <p class="paper-desc">Post-training makes reasoning models smarter, but often less safe than their instruction-tuned parents. We tested whether borrowing a single hidden state from Qwen2.5-7B-Instruct could restore safety in OpenThinker3-7B—no retraining required. Spoiler: one state can flip a fact, not a conscience. Read the blog to see why, and what actually worked.</p>
         </div>
       </article>
       <article class="paper">
